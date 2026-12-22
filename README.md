@@ -9,12 +9,13 @@ Live at **https://codyni123.github.io**
 Hand-written static HTML/CSS with a sprinkle of vanilla JS. No framework, no build step.
 GitHub Pages serves the repo root directly.
 
-- `index.html`: home (hero, marquee, proof tiles, projects)
-- `red-10.html` / `liars-dice.html` / `cardful.html`: project case studies
+- `index.html`: home (intro, four project tiles, how they get made, earlier jobs)
+- `ipose.html` / `cardful.html` / `liars-dice.html` / `red-10.html`: project case studies
 - `about.html` / `contact.html` / `resume.html` (experience summary)
 - `css/style.css`: the whole design system
-- `js/main.js`: scroll-reveal animations (IntersectionObserver)
-- `assets/`: portrait photo (`photo.jpg`), app icons, screenshots, favicon, OG image
+- `js/main.js`: headline entrance, scroll reveals, header edge, copy button
+- `assets/`: portrait (`photo.jpg`), app icons, favicon, share image (`og.png`)
+- `assets/shots/`: raw app screens (600px wide WebP) shown inside CSS phone frames
 
 ## The apps and their sites
 
@@ -23,13 +24,14 @@ their own repos; this portfolio only links out.
 
 | App | App Store | Site |
 | --- | --- | --- |
+| ipose | `apps.apple.com/app/id6818018078` | https://codyni123.github.io/ipose-site/ (repo `ipose-site`) |
 | Red 10 | `apps.apple.com/app/id6762503277` | https://red10.web.app/ (Firebase Hosting, `Red 10/firebase/hosting`) |
 | Liar's Dice | `apps.apple.com/app/id6767948698` | https://codyni123.github.io/liars-dice-site/ (repo `liars-dice-site`) |
 | Cardful | `apps.apple.com/us/app/cardful-credit-card-rewards/id6776520049` | https://getcardful.pages.dev/ (Cloudflare Pages, `cardful/docs`) |
 
 ## The numbers on the site
 
-The proof tiles (`.numbers`) show outcomes, not build stats. Cody deliberately uses floors and
+The result line under each home tile and the `.facts` row on each case page show outcomes, not build stats. Cody deliberately uses floors and
 rounded-up estimates so the figures stay true as the apps grow and rarely need editing.
 
 | Figure | Where it shows | Basis (checked 2026-09-09) |
@@ -40,7 +42,7 @@ rounded-up estimates so the figures stay true as the apps grow and rarely need e
 | $7,100+ credits tracked in Cardful | home, Cardful | Supabase: annualized `benefit_catalog.value_cents` for every active `user_card`, $7,128. Users had also logged $1,547 of credits as used. A floor. |
 | 85 cards, 200+ credits catalogued | Cardful | Supabase `card_catalog` (85 active) and `benefit_catalog` (201 rows). |
 | 30 languages | Liar's Dice | The App Store listing. |
-| 5.0 stars, all three apps | everywhere | Public App Store pages: Red 10 (3 ratings), Liar's Dice (9), Cardful (1). |
+| 5.0 rating | Red 10, Liar's Dice, Cardful | Public App Store pages (checked 2026-12-22): Red 10 (3 ratings), Liar's Dice (10), Cardful (1). ipose has no ratings yet, so it shows none and nothing on the site says "all apps rated 5.0". |
 
 ## Search and analytics
 
@@ -63,9 +65,9 @@ rounded-up estimates so the figures stay true as the apps grow and rarely need e
 - **Copy style:** no em dashes. Use a period, a comma, or a colon instead. En dashes appear
   only in year ranges on the Experience page. No italics anywhere.
 - **Swap the photo:** the portrait is `assets/photo.jpg` (currently an 800x1023 JPEG, ~74 KB),
-  referenced from the `<div class="polaroid">` block in `index.html` and `about.html` and from
+  referenced from the `<div class="portrait">` block in `index.html` and `about.html` and from
   the Person JSON-LD `image` in both. Replace the file and keep the name; no markup changes.
-  Both slots crop with `object-fit: cover` (21:26 on home, 4:5 on About), so a portrait source
+  Both slots crop with `object-fit: cover` (4:5, square on phones for home), so a portrait source
   near 4:5 with the face centered works best. This is how the current file was made (Pillow,
   800px wide, progressive JPEG, color profile kept):
 
@@ -80,14 +82,24 @@ rounded-up estimates so the figures stay true as the apps grow and rarely need e
   EOF
   ```
 
-  The ink placeholder div stays behind the image as the fallback while it loads or if it is
-  ever removed. The OG image (`assets/og.png`) has no photo in it, so it never needs redoing.
+  The OG image (`assets/og.png`) has no photo in it, so it never needs redoing.
   GitHub Pages caches assets for 10 minutes, so hard-refresh to see a swap right after deploy.
-- **Add a project:** copy one of the case-study pages, add a row in `index.html`, add the
+- **Add a project:** copy one of the case-study pages, add a tile in `index.html`, a `--stage` colour in `css/style.css`, add the
   site link to every footer, wire the "Next project" links so the cycle stays closed, and add
   the new URL to `sitemap.xml`.
 
 The site deliberately hosts no résumé file. The experience page is a summary only.
 
-Design: warm paper (`#f0eee9`), Space Grotesk display, IBM Plex Mono labels,
-Source Sans 3 body, red accent borrowed from the Red 10 icon.
+**Project order** (home tiles, next-project links, footers): Cardful, Liar's Dice, ipose, Red 10.
+The first project gets the wide tile (`.project--lead`, two phones).
+
+**Voice:** plain first person, like Cody talks. Say what an app does and "from idea to launch";
+avoid lines that claim credit ("I made the calls") or list small tasks as wins.
+
+**Before pushing a layout change**, check widths between phone and desktop too, especially 700 to
+1000px. The project tiles switch layout at 960px and 720px.
+
+Design: white page, near-black ink, one typeface (Schibsted Grotesk), and colour only from the
+apps: each has its own stage (`.stage--ipose` mint, `--cardful` espresso, `--dice` sand, `--red10`
+red) with real screens in CSS phone frames. Headlines set their second phrase in grey. No pills,
+all-caps labels, marquee, tilted photos or gradients.

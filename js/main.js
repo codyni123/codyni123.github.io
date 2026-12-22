@@ -62,7 +62,7 @@
     var label = btn.innerHTML;
     btn.addEventListener("click", function () {
       var done = function () {
-        btn.innerHTML = "Copied ✓";
+        btn.textContent = "Copied";
         setTimeout(function () { btn.innerHTML = label; }, 1600);
       };
       if (navigator.clipboard) navigator.clipboard.writeText(btn.getAttribute("data-copy")).then(done, done);
