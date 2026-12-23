@@ -28,12 +28,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="case w-cardful">
 
   <header class="site-header">
     <div class="container">
@@ -48,7 +45,8 @@
   </header>
 
   <main>
-    <article class="container page-case">
+    <article>
+      <div class="case-top"><div class="container">
       <a class="back fade-up" href="index.html#projects">All projects</a>
 
       <div class="case-head">
@@ -63,12 +61,13 @@
         </div>
       </div>
 
-      <div class="stage stage--cardful case-stage fade-up" style="--d:.3s">
+      <div class="case-stage fade-up" style="--d:.3s">
         <span class="phone"><img src="assets/shots/cf-home.webp" alt="Cardful home screen with fees and unused credits" width="600" height="1304"></span>
         <span class="phone"><img src="assets/shots/cf-best-card.webp" alt="Cardful suggesting the Amex Gold card for dining" width="600" height="1304"></span>
         <span class="phone"><img src="assets/shots/cf-card-fee.webp" alt="Cardful comparing used credits with an annual fee" width="600" height="1304"></span>
       </div>
-
+      </div></div>
+      <div class="container page-case">
       <dl class="facts reveal">
         <div><dt>Credits people are tracking</dt><dd>$7,100+</dd></div>
         <div><dt>Cards covered, with 200+ credits</dt><dd>85</dd></div>
@@ -83,8 +82,8 @@
         </dl>
         <div class="case-intro reveal">
           <p class="lede">A lot of credit cards come with credits that are easy to forget about. Cardful keeps track of them, along with your points and annual fees, and tells you which card to use.</p>
-          <p>Search for a store and it ranks the cards you have by what you'd earn there, with the math shown. It reminds you before a credit expires, and you can see whether each card has made back its annual fee.</p>
-          <p>There's no bank login. So far people are tracking $7,100+ in credits and have used $1,500+ of them. The <a class="link" href="https://getcardful.pages.dev/" target="_blank" rel="noopener">website</a> explains how it values points.</p>
+          <p>Search for a store and it ranks the cards you have by what you’d earn there, with the math shown. It reminds you before a credit expires, and you can see whether each card has made back its annual fee.</p>
+          <p>There’s no bank login. So far people are tracking $7,100+ in credits and have used $1,500+ of them. The <a class="link" href="https://getcardful.pages.dev/" target="_blank" rel="noopener">website</a> explains how it values points.</p>
         </div>
       </div>
 
@@ -92,7 +91,7 @@
         <div class="stage stage--cardful reveal"><span class="phone"><img src="assets/shots/cf-credit-detail.webp" alt="Cardful showing a $500 hotel credit with $250 used" width="600" height="1304" loading="lazy"></span></div>
         <div class="reveal">
           <h2>Credits, before they expire</h2>
-          <p>Some credits reset every month and some once a year. Cardful shows how much is left on each one and when it resets, like this $500 hotel credit that's half used.</p>
+          <p>Some credits reset every month and some once a year. Cardful shows how much is left on each one and when it resets, like this $500 hotel credit that’s half used.</p>
         </div>
       </section>
 
@@ -102,15 +101,16 @@
         <div class="note reveal"><h3>A page for every card</h3><p>The website has a page for each card in the app, so you can look yours up before you download anything.</p></div>
       </div>
 
-      <a class="next reveal" href="liars-dice.html">
+      <a class="next n-dice reveal" href="liars-dice.html">
         <div class="stage stage--dice">
           <div>
             <div class="next-label">Next project</div>
-            <div class="next-name">Liar's Dice</div>
+            <div class="next-name">Liar’s Dice</div>
           </div>
           <span class="phone"><img src="assets/shots/ld-home.webp" alt="" width="600" height="1304" loading="lazy"></span>
         </div>
       </a>
+      </div>
     </article>
   </main>
 
@@ -127,7 +127,7 @@
         <span>© 2026 Cody Ni</span>
         <div class="footer-links">
           <a href="https://getcardful.pages.dev/" target="_blank" rel="noopener">Cardful</a>
-          <a href="https://codyni123.github.io/liars-dice-site/" target="_blank" rel="noopener">Liar's Dice</a>
+          <a href="https://codyni123.github.io/liars-dice-site/" target="_blank" rel="noopener">Liar’s Dice</a>
           <a href="https://codyni123.github.io/ipose-site/" target="_blank" rel="noopener">ipose</a>
           <a href="https://red10.web.app/" target="_blank" rel="noopener">Red 10</a>
           <a href="https://github.com/codyni123" target="_blank" rel="noopener">GitHub</a>
@@ -136,6 +136,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script src="js/main.js" onerror="document.documentElement.classList.remove('js')"></script>
 </body>
 </html>

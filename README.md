@@ -41,7 +41,7 @@ rounded-up estimates so the figures stay true as the apps grow and rarely need e
 | 3,000+ Liar's Dice games played | Liar's Dice | Estimate. The app has no analytics by design, so this is 1,000+ downloads times a conservative three games per install (every install opens with a guided game, and review prompts fire at 5, 10, and 20 games). Adjust if it ever feels off. |
 | $7,100+ credits tracked in Cardful | home, Cardful | Supabase: annualized `benefit_catalog.value_cents` for every active `user_card`, $7,128. Users had also logged $1,547 of credits as used. A floor. |
 | 85 cards, 200+ credits catalogued | Cardful | Supabase `card_catalog` (85 active) and `benefit_catalog` (201 rows). |
-| 30 languages | Liar's Dice | The App Store listing. |
+| 31 languages | home, Liar's Dice | Localizations in the app itself. |
 | 5.0 rating | Red 10, Liar's Dice, Cardful | Public App Store pages (checked 2026-12-22): Red 10 (3 ratings), Liar's Dice (10), Cardful (1). ipose has no ratings yet, so it shows none and nothing on the site says "all apps rated 5.0". |
 
 ## Search and analytics
@@ -84,14 +84,14 @@ rounded-up estimates so the figures stay true as the apps grow and rarely need e
 
   The OG image (`assets/og.png`) has no photo in it, so it never needs redoing.
   GitHub Pages caches assets for 10 minutes, so hard-refresh to see a swap right after deploy.
-- **Add a project:** copy one of the case-study pages, add a tile in `index.html`, a `--stage` colour in `css/style.css`, add the
+- **Add a project:** copy one of the case-study pages, draw a poster in `index.html` (`.poster--name`), add its `.stage--name` and `.w-name` colours in `css/style.css`, add the
   site link to every footer, wire the "Next project" links so the cycle stays closed, and add
   the new URL to `sitemap.xml`.
 
 The site deliberately hosts no résumé file. The experience page is a summary only.
 
 **Project order** (home tiles, next-project links, footers): Cardful, Liar's Dice, ipose, Red 10.
-The first project gets the wide tile (`.project--lead`, two phones).
+Cardful and Red 10 get the wide posters (`.project--wide`, 7 of 12 columns), the other two 5 of 12.
 
 **Voice:** plain first person, like Cody talks. Say what an app does and "from idea to launch";
 avoid lines that claim credit ("I made the calls") or list small tasks as wins.
@@ -99,7 +99,11 @@ avoid lines that claim credit ("I made the calls") or list small tasks as wins.
 **Before pushing a layout change**, check widths between phone and desktop too, especially 700 to
 1000px. The project tiles switch layout at 960px and 720px.
 
-Design: white page, near-black ink, one typeface (Schibsted Grotesk), and colour only from the
-apps: each has its own stage (`.stage--ipose` mint, `--cardful` espresso, `--dice` sand, `--red10`
-red) with real screens in CSS phone frames. Headlines set their second phrase in grey. No pills,
-all-caps labels, marquee, tilted photos or gradients.
+Design (December 2026): a quiet white gallery in one font, San Francisco (the system stack, nothing
+loaded), which the apps and all their sites share. Each app is a poster in its own site's colours and
+art: Cardful's wallet, Mochi at the dice table, ipose's viewfinder, Red 10's cards. The posters
+are HTML and CSS sized in container units (`cqw`); the images are in `assets/posters/`. Each project
+page opens in that same world, header included (`body.w-name`). Motion is one small move per poster on
+hover, and ipose's camera drops to the right height once. All off under reduced motion.
+`assets/og.png` is a screenshot of the same posters. The blue strip under the wall links to waitly
+until it launches.

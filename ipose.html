@@ -28,12 +28,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="case w-ipose">
 
   <header class="site-header">
     <div class="container">
@@ -48,7 +45,8 @@
   </header>
 
   <main>
-    <article class="container page-case">
+    <article>
+      <div class="case-top"><div class="container">
       <a class="back fade-up" href="index.html#projects">All projects</a>
 
       <div class="case-head">
@@ -63,15 +61,16 @@
         </div>
       </div>
 
-      <div class="stage stage--ipose case-stage fade-up" style="--d:.3s">
+      <div class="case-stage fade-up" style="--d:.3s">
         <span class="phone"><img src="assets/shots/ipose-home.webp" alt="ipose home screen with a snow day photo idea" width="600" height="1304"></span>
         <span class="phone"><img src="assets/shots/ipose-coach.webp" alt="ipose camera telling the photographer to hold the phone lower, to knee height" width="600" height="1304"></span>
         <span class="phone"><img src="assets/shots/ipose-poses.webp" alt="ipose pose library" width="600" height="1304"></span>
       </div>
-
+      </div></div>
+      <div class="container page-case">
       <dl class="facts reveal">
         <div><dt>Coaching and auto capture</dt><dd>Free</dd></div>
-        <div><dt>Your photos aren&#39;t uploaded</dt><dd>On device</dd></div>
+        <div><dt>Your photos aren’t uploaded</dt><dd>On device</dd></div>
         <div><dt>Open it and start shooting</dt><dd>No account</dd></div>
       </dl>
 
@@ -94,18 +93,18 @@
           <figure><img src="assets/shots/ipose-just-right.webp" alt="The same two people in the same pose, photographed from waist height and looking natural" width="700" height="933" loading="lazy"><figcaption>Waist height, one step back</figcaption></figure>
         </div>
         <div class="reveal">
-          <h2>It&#39;s usually the angle</h2>
-          <p>This is the same couple in the same pose. In the second picture the phone is lower and a step further back, and that's the only difference.</p>
+          <h2>It’s usually the angle</h2>
+          <p>This is the same couple in the same pose. In the second picture the phone is lower and a step further back, and that’s the only difference.</p>
         </div>
       </section>
 
       <div class="notes">
-        <div class="note reveal"><h3>For whoever has the phone</h3><p>They&#39;ve probably never seen the app, so it gives them one short instruction at a time. After three photos it tells them to hand the phone back.</p></div>
+        <div class="note reveal"><h3>For whoever has the phone</h3><p>They’ve probably never seen the app, so it gives them one short instruction at a time. After three photos it tells them to hand the phone back.</p></div>
         <div class="note reveal"><h3>Photo ideas</h3><p>Each one tells you where to stand, what to bring and what to say. The ones in season come first, so you get snow in December.</p></div>
         <div class="note reveal"><h3>Free, with an upgrade</h3><p>Coaching and auto capture are free. ipose Pro adds the rest of the poses, framings and photo ideas.</p></div>
       </div>
 
-      <a class="next reveal" href="red-10.html">
+      <a class="next n-red10 reveal" href="red-10.html">
         <div class="stage stage--red10">
           <div>
             <div class="next-label">Next project</div>
@@ -114,6 +113,7 @@
           <span class="phone"><img src="assets/shots/red10-bomb.webp" alt="" width="600" height="1304" loading="lazy"></span>
         </div>
       </a>
+      </div>
     </article>
   </main>
 
@@ -130,7 +130,7 @@
         <span>© 2026 Cody Ni</span>
         <div class="footer-links">
           <a href="https://getcardful.pages.dev/" target="_blank" rel="noopener">Cardful</a>
-          <a href="https://codyni123.github.io/liars-dice-site/" target="_blank" rel="noopener">Liar's Dice</a>
+          <a href="https://codyni123.github.io/liars-dice-site/" target="_blank" rel="noopener">Liar’s Dice</a>
           <a href="https://codyni123.github.io/ipose-site/" target="_blank" rel="noopener">ipose</a>
           <a href="https://red10.web.app/" target="_blank" rel="noopener">Red 10</a>
           <a href="https://github.com/codyni123" target="_blank" rel="noopener">GitHub</a>
@@ -139,6 +139,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script src="js/main.js" onerror="document.documentElement.classList.remove('js')"></script>
 </body>
 </html>

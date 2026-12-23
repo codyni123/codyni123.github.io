@@ -28,12 +28,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="case w-red10">
 
   <header class="site-header">
     <div class="container">
@@ -48,7 +45,8 @@
   </header>
 
   <main>
-    <article class="container page-case">
+    <article>
+      <div class="case-top"><div class="container">
       <a class="back fade-up" href="index.html#projects">All projects</a>
 
       <div class="case-head">
@@ -63,12 +61,13 @@
         </div>
       </div>
 
-      <div class="stage stage--red10 case-stage fade-up" style="--d:.3s">
+      <div class="case-stage fade-up" style="--d:.3s">
         <span class="phone"><img src="assets/shots/red10-home.webp" alt="Red 10 home screen" width="600" height="1304"></span>
         <span class="phone"><img src="assets/shots/red10-table.webp" alt="Red 10 mid-game, with a pair of jacks to beat" width="600" height="1304"></span>
         <span class="phone"><img src="assets/shots/red10-lobby.webp" alt="Red 10 private room lobby with a room code" width="600" height="1304"></span>
       </div>
-
+      </div></div>
+      <div class="container page-case">
       <dl class="facts reveal">
         <div><dt>Games played</dt><dd>1,000+</dd></div>
         <div><dt>App Store rating</dt><dd>5.0</dd></div>
@@ -82,8 +81,8 @@
           <div><dt>Launched</dt><dd>May 2026</dd></div>
         </dl>
         <div class="case-intro reveal">
-          <p class="lede">Six people, two teams, and you don't know who's on yours. If you're holding a red ten you're on the red team, and you can keep that to yourself.</p>
-          <p>It's in the same family as Big Two: play something higher, and try to get rid of your cards first. The fun is in working out who's on your side from what they play.</p>
+          <p class="lede">Six people, two teams, and you don’t know who’s on yours. If you’re holding a red ten you’re on the red team, and you can keep that to yourself.</p>
+          <p>It’s in the same family as Big Two: play something higher, and try to get rid of your cards first. The fun is in working out who’s on your side from what they play.</p>
           <p>It can be hard to get six people together, so AI can fill any empty seats. The full rules are on the <a class="link" href="https://red10.web.app/" target="_blank" rel="noopener">website</a>.</p>
         </div>
       </div>
@@ -97,12 +96,12 @@
       </section>
 
       <div class="notes">
-        <div class="note reveal"><h3>Learning the game</h3><p>There&#39;s a guided tutorial, then AI opponents at three levels to practice against.</p></div>
-        <div class="note reveal"><h3>With friends</h3><p>Send a link or a four-letter code and everyone ends up in the same room. If someone doesn&#39;t have the app, the link opens a web page instead.</p></div>
-        <div class="note reveal"><h3>With everyone else</h3><p>There are casual and ranked matches, plus leaderboards if you&#39;re competitive.</p></div>
+        <div class="note reveal"><h3>Learning the game</h3><p>There’s a guided tutorial, then AI opponents at three levels to practice against.</p></div>
+        <div class="note reveal"><h3>With friends</h3><p>Send a link or a four-letter code and everyone ends up in the same room. If someone doesn’t have the app, the link opens a web page instead.</p></div>
+        <div class="note reveal"><h3>With everyone else</h3><p>There are casual and ranked matches, plus leaderboards if you’re competitive.</p></div>
       </div>
 
-      <a class="next reveal" href="cardful.html">
+      <a class="next n-cardful reveal" href="cardful.html">
         <div class="stage stage--cardful">
           <div>
             <div class="next-label">Next project</div>
@@ -111,6 +110,7 @@
           <span class="phone"><img src="assets/shots/cf-wallet.webp" alt="" width="600" height="1304" loading="lazy"></span>
         </div>
       </a>
+      </div>
     </article>
   </main>
 
@@ -127,7 +127,7 @@
         <span>© 2026 Cody Ni</span>
         <div class="footer-links">
           <a href="https://getcardful.pages.dev/" target="_blank" rel="noopener">Cardful</a>
-          <a href="https://codyni123.github.io/liars-dice-site/" target="_blank" rel="noopener">Liar's Dice</a>
+          <a href="https://codyni123.github.io/liars-dice-site/" target="_blank" rel="noopener">Liar’s Dice</a>
           <a href="https://codyni123.github.io/ipose-site/" target="_blank" rel="noopener">ipose</a>
           <a href="https://red10.web.app/" target="_blank" rel="noopener">Red 10</a>
           <a href="https://github.com/codyni123" target="_blank" rel="noopener">GitHub</a>
@@ -136,6 +136,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script src="js/main.js" onerror="document.documentElement.classList.remove('js')"></script>
 </body>
 </html>

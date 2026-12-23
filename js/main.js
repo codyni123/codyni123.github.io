@@ -49,6 +49,31 @@
     });
   }
 
+  /* 2b. the ipose poster: the camera drops to the right height once, and again on hover */
+  var film = document.querySelector("[data-film]");
+  if (film && !reduced && "IntersectionObserver" in window) {
+    var view = film.parentElement, label = view.querySelector("b"), frames = [], playing = false;
+    var show = function (n) {
+      film.src = frames[n].src;
+      var ok = n === frames.length - 1;
+      view.classList.toggle("ok", ok);
+      label.textContent = ok ? "Hold it there" : "Hold the phone lower";
+    };
+    var play = function () {
+      if (playing || !frames.length) return;
+      playing = true; show(0);
+      var n = 0, start = setTimeout(function () {
+        var t = setInterval(function () { show(++n); if (n === frames.length - 1) { clearInterval(t); playing = false; } }, 90);
+      }, 700);
+    };
+    new IntersectionObserver(function (es, ob) {
+      if (!es[0].isIntersecting) return; ob.disconnect();
+      for (var n = 0, wait = []; n < +film.dataset.film; n++) { var im = new Image(); im.src = "assets/posters/pose-" + (n < 10 ? "0" : "") + n + ".webp"; wait.push(im); }
+      Promise.all(wait.map(function (im) { return im.decode(); })).then(function () { frames = wait; play(); }, function () {});
+    }, { threshold: 0.4 }).observe(view);
+    film.closest(".tile").addEventListener("pointerenter", play);
+  }
+
   /* 3. header gains a firmer edge once you scroll */
   var header = document.querySelector(".site-header");
   if (header) {
