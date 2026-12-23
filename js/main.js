@@ -71,8 +71,19 @@
       for (var n = 0, wait = []; n < +film.dataset.film; n++) { var im = new Image(); im.src = "assets/posters/pose-" + (n < 10 ? "0" : "") + n + ".webp"; wait.push(im); }
       Promise.all(wait.map(function (im) { return im.decode(); })).then(function () { frames = wait; play(); }, function () {});
     }, { threshold: 0.4 }).observe(view);
-    film.closest(".tile").addEventListener("pointerenter", play);
+    film.closest(".tile").addEventListener("hot", play);
   }
+
+  /* 2c. hover moves start only when the mouse itself moves. Plain :hover also fires when
+     the page scrolls a poster under a still cursor, which looks like jitter. */
+  document.querySelectorAll(".tile, .next").forEach(function (el) {
+    el.addEventListener("pointermove", function (e) {
+      if (e.pointerType === "touch" || el.classList.contains("hot")) return;
+      el.classList.add("hot");
+      el.dispatchEvent(new Event("hot"));
+    });
+    el.addEventListener("pointerleave", function () { el.classList.remove("hot"); });
+  });
 
   /* 3. header gains a firmer edge once you scroll */
   var header = document.querySelector(".site-header");

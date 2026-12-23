@@ -104,7 +104,9 @@ Design (December 2026): a quiet white gallery in one font, San Francisco (the sy
 loaded), which the apps and all their sites share. Each app is a poster in its own site's colours and
 art: Cardful's wallet, Mochi at the dice table, ipose's viewfinder, Red 10's cards. The posters
 are HTML and CSS sized in container units (`cqw`); the images are in `assets/posters/`. Each project
-page opens in that same world, header included (`body.w-name`). Motion is one small move per poster on
+page opens in that same world, header included (`body.w-name`). Sections fade in without sliding, and hover
+moves start only when the mouse moves (`.hot`, set in `js/main.js`), so scrolling never sets them off.
+Motion is one small move per poster on
 hover, and ipose's camera drops to the right height once. All off under reduced motion.
 The posters use each site's exact colors (the variables at the top of `css/style.css`), so when an app
 site's color changes, change it here and redo `assets/og.png`, a screenshot of the same posters. The
