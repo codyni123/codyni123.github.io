@@ -11,6 +11,7 @@ GitHub Pages serves the repo root directly.
 
 - `index.html`: home (intro, four project tiles, how they get made, earlier jobs)
 - `ipose.html` / `cardful.html` / `liars-dice.html` / `red-10.html`: project case studies
+- `404.html`: the page for a wrong address
 - `about.html` / `contact.html` / `resume.html` (experience summary)
 - `css/style.css`: the whole design system
 - `js/main.js`: headline entrance, scroll reveals, header edge, copy button
@@ -105,5 +106,7 @@ art: Cardful's wallet, Mochi at the dice table, ipose's viewfinder, Red 10's car
 are HTML and CSS sized in container units (`cqw`); the images are in `assets/posters/`. Each project
 page opens in that same world, header included (`body.w-name`). Motion is one small move per poster on
 hover, and ipose's camera drops to the right height once. All off under reduced motion.
-`assets/og.png` is a screenshot of the same posters. The blue strip under the wall links to waitly
+The posters use each site's exact colors (the variables at the top of `css/style.css`), so when an app
+site's color changes, change it here and redo `assets/og.png`, a screenshot of the same posters. The
+turquoise strip under the wall links to waitly
 until it launches.
