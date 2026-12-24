@@ -1,0 +1,17 @@
+# Cody Ni
+
+> Cody Ni is a product marketing manager in Los Angeles who also makes iPhone apps. These are the official pages for each app.
+
+## Apps
+
+- [Cardful](https://getcardful.pages.dev/): credit card rewards and benefits tracker for iPhone and iPad. Tracks statement credits and annual fees and picks the best card, with no bank login. Free to start. [App Store](https://apps.apple.com/app/id6776520049)
+- [Liar's Dice](https://codyni123.github.io/liars-dice-site/): free bluffing dice game for iPhone and iPad, with no ads. Solo against AI, one phone passed around, or online rooms for up to six. [App Store](https://apps.apple.com/app/id6767948698)
+- [ipose](https://codyni123.github.io/ipose-site/): pose and photo coach for iPhone and iPad. It tells whoever is holding your phone where to stand and how high to hold it. Free, with an optional Pro subscription. [App Store](https://apps.apple.com/app/id6818018078)
+- [Red 10](https://red10.web.app/): free six-player card game with hidden teams, for iPhone and iPad. [App Store](https://apps.apple.com/app/id6762503277)
+
+## Useful pages
+
+- [Liar's Dice rules](https://codyni123.github.io/liars-dice-site/how-to-play/)
+- [Liar's Dice odds](https://codyni123.github.io/liars-dice-site/odds/)
+- [Ten easy photo poses](https://codyni123.github.io/ipose-site/photo-poses/)
+- [About Cody Ni](https://codyni123.github.io/about.html)

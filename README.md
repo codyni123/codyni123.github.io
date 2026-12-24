@@ -52,8 +52,10 @@ rounded-up estimates so the figures stay true as the apps grow and rarely need e
   The three app sites are separate properties in the same Google account. The Liar's Dice site is
   also covered by this property because it lives under the same origin.
 - **`robots.txt` and `sitemap.xml`** live at the repo root. Crawlers only read robots.txt at the
-  origin root, so this file also governs `/liars-dice-site/` and lists both sitemaps. Add any new
+  origin root, so this file also governs `/liars-dice-site/` and `/ipose-site/` and lists all three sitemaps. Add any new
   page to `sitemap.xml` (the sitemap has no `lastmod` on purpose; a stale date is worse than none).
+- **`llms.txt`** lists the four apps for AI assistants. **`6aca7462c36e0ec0375117e6aea916be.txt`** is the IndexNow key;
+  at the root it covers every site under this origin.
 - **Google Analytics 4:** property "Cody Ni Portfolio", web stream `G-BJH40EXPVB`, same Google
   account. The gtag snippet sits in the `<head>` of every page; copy it into any new page.
   Enhanced measurement is on, so outbound clicks (App Store, app sites, LinkedIn) are tracked
